@@ -2,11 +2,7 @@
 
 This repository contains a course-oriented real-time analytics project for telematics-based motor insurance. It demonstrates how synthetic driving events can be produced, streamed through Kafka, processed with Spark Structured Streaming, converted into driver-level features, scored with an interpretable GLM, and used for both periodic premium scoring and real-time operational decisions.
 
-The project was developed in the context of a Real-Time Analytics course workspace:
-
-```text
-C:\Users\jakob\OneDrive\Pulpit\A_MAGISTERKA SGH\Analiza_danych_w_czasie_rzeczywistym\Project
-```
+The project was developed as part of a Real-Time Analytics course.
 
 ## Repository Structure
 
